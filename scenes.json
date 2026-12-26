@@ -11,40 +11,6 @@
       "clockLeftU": 0,
       "dateTopU": 42,
       "darkClock": false
-    },
-    {
-      "id": "night",
-      "name": "Night Peaks",
-      "bg": "scenes/night/bg.webp",
-      "fg": "scenes/night/fg.webp",
-      "clockTopU": 62,
-      "clockSizeU": 178,
-      "clockLeftU": 0,
-      "dateTopU": 42,
-      "darkClock": false
-    },
-    {
-      "id": "golden",
-      "name": "Golden Hour",
-      "bg": "scenes/golden/bg.webp",
-      "fg": "scenes/golden/fg.webp",
-      "clockTopU": 76,
-      "clockSizeU": 195,
-      "clockLeftU": 0,
-      "dateTopU": 53,
-      "darkClock": false
-    },
-    {
-      "id": "water",
-      "name": "Waterline",
-      "bg": "scenes/water/bg.webp",
-      "fg": null,
-      "waterSplit": true,
-      "clockTopU": 134,
-      "clockSizeU": 210,
-      "clockLeftU": 0,
-      "dateTopU": 108,
-      "darkClock": false
     }
   ]
 }
