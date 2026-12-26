@@ -2,10 +2,54 @@
   "version": 1,
   "scenes": [
     {
-      "id": "scene_01",
-      "name": "Scene 01",
-      "bg": "scenes/scene_01/bg.jpg",
-      "fg": "scenes/scene_01/fg.webp",
+      "id": "02",
+      "name": "Scene 02",
+      "bg": "scenes/02/bg.png",
+      "fg": "scenes/02/fg.png",
+      "clockTopU": 62,
+      "clockSizeU": 178,
+      "clockLeftU": 0,
+      "dateTopU": 42,
+      "darkClock": false
+    },
+    {
+      "id": "03",
+      "name": "Scene 03",
+      "bg": "scenes/03/bg.png",
+      "fg": "scenes/03/fg.png",
+      "clockTopU": 62,
+      "clockSizeU": 178,
+      "clockLeftU": 0,
+      "dateTopU": 42,
+      "darkClock": false
+    },
+    {
+      "id": "04",
+      "name": "Scene 04",
+      "bg": "scenes/04/bg.png",
+      "fg": "scenes/04/fg.png",
+      "clockTopU": 62,
+      "clockSizeU": 178,
+      "clockLeftU": 0,
+      "dateTopU": 42,
+      "darkClock": false
+    },
+    {
+      "id": "05",
+      "name": "Scene 05",
+      "bg": "scenes/05/bg.png",
+      "fg": "scenes/05/fg.png",
+      "clockTopU": 62,
+      "clockSizeU": 178,
+      "clockLeftU": 0,
+      "dateTopU": 42,
+      "darkClock": false
+    },
+    {
+      "id": "06",
+      "name": "Scene 06",
+      "bg": "scenes/06/bg.png",
+      "fg": "scenes/06/fg.png",
       "clockTopU": 62,
       "clockSizeU": 178,
       "clockLeftU": 0,
