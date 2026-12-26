@@ -48,10 +48,10 @@ Mở file [`template/template_1280x720.svg`](template/template_1280x720.svg) tro
 
 1. **Tạo khung vẽ (Canvas):** `1280 × 720 px`.
 2. **Canh bố cục theo 4 vùng hướng dẫn trên Template:**
-   * **Vùng Ngày & Thời tiết (`y ≈ 56 px`):** Tránh để chi tiết quá sáng/rối ngay sát mép trên.
-   * **Vùng Đồng hồ kính (`y: 83 → 320 px`):** Khu vực hiển thị con số đồng hồ lớn (`9:41`).
-   * **Vùng Cắt tiền cảnh (`y: 220 → 480 px`):** Đặt phần đỉnh núi, tán cây, mái nhà... nằm trong khoảng này để **cắt ngang qua nửa dưới đồng hồ** đẹp nhất.
-   * **Vùng Dock (`y: 565 → 700 px`):** Thanh ứng dụng Liquid Glass nằm ở đây, không đặt chi tiết quan trọng ở 150 px cuối màn hình.
+   * **Vùng Ngày & Thời tiết (`y: 64 → 96 px`):** Tránh để chi tiết quá sáng/rối ngay sát mép trên.
+   * **Vùng Đồng hồ kính (`x: 425 → 855 px`, `y: 110 → 318 px`):** Khu vực hiển thị con số đồng hồ lớn.
+   * **Vùng Cắt tiền cảnh (`y: 255 → 325 px`):** Đặt phần đỉnh núi, tán cây, mái nhà... nằm trong khoảng này để **cắt nhẹ 15–30% chân đồng hồ** đẹp nhất (tránh đẩy lên cao quá `y = 245 px` kẻo che mất số).
+   * **Vùng Dock (`x: 88 → 1192 px`, `y: 562 → 700 px`):** Thanh ứng dụng Liquid Glass nằm ở đây, không đặt chi tiết quan trọng ở vùng này.
 3. **Cách xuất file:**
    * **Trường hợp 1 — Ảnh đa lớp (`bg + fg`):**
      * Ẩn lớp template, xuất toàn bộ nền thành **`bg.webp`** (hoặc `.jpg`, chất lượng `80–85%`).
