@@ -2,6 +2,17 @@
   "version": 1,
   "scenes": [
     {
+      "id": "scene_01",
+      "name": "Scene 01",
+      "bg": "scenes/scene_01/bg.jpg",
+      "fg": "scenes/scene_01/fg.webp",
+      "clockTopU": 62,
+      "clockSizeU": 178,
+      "clockLeftU": 0,
+      "dateTopU": 42,
+      "darkClock": false
+    },
+    {
       "id": "night",
       "name": "Night Peaks",
       "bg": "scenes/night/bg.webp",
