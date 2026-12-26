@@ -5,10 +5,162 @@
       "id": "01",
       "name": "Dynamic 01",
       "frames": [
-        { "hour": 6,  "bg": "dynamic/01/06.jpg", "darkClock": false },
-        { "hour": 12, "bg": "dynamic/01/12.jpg", "darkClock": false },
-        { "hour": 17, "bg": "dynamic/01/17.jpg", "darkClock": false },
-        { "hour": 21, "bg": "dynamic/01/21.jpg", "darkClock": false }
+        {
+          "hour": 6,
+          "bg": "dynamic/01/06.jpg",
+          "darkClock": false
+        },
+        {
+          "hour": 12,
+          "bg": "dynamic/01/12.jpg",
+          "darkClock": false
+        },
+        {
+          "hour": 17,
+          "bg": "dynamic/01/17.jpg",
+          "darkClock": false
+        },
+        {
+          "hour": 21,
+          "bg": "dynamic/01/21.jpg",
+          "darkClock": false
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "name": "Dynamic 02",
+      "frames": [
+        {
+          "hour": 6,
+          "bg": "dynamic/02/06.jpg",
+          "darkClock": false
+        },
+        {
+          "hour": 16,
+          "bg": "dynamic/02/16.jpg",
+          "darkClock": false
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "name": "Dynamic 03",
+      "frames": [
+        {
+          "hour": 6,
+          "bg": "dynamic/03/06.jpg",
+          "darkClock": false
+        },
+        {
+          "hour": 18,
+          "bg": "dynamic/03/18.jpg",
+          "darkClock": false
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "name": "Dynamic 04",
+      "frames": [
+        {
+          "hour": 6,
+          "bg": "dynamic/04/06.jpg",
+          "darkClock": false
+        },
+        {
+          "hour": 18,
+          "bg": "dynamic/04/18.jpg",
+          "darkClock": false
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "name": "Dynamic 05",
+      "frames": [
+        {
+          "hour": 6,
+          "bg": "dynamic/05/06.jpg",
+          "darkClock": false
+        },
+        {
+          "hour": 18,
+          "bg": "dynamic/05/18.jpg",
+          "darkClock": false
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "name": "Dynamic 06",
+      "frames": [
+        {
+          "hour": 0,
+          "bg": "dynamic/06/24.jpg",
+          "darkClock": false
+        },
+        {
+          "hour": 6,
+          "bg": "dynamic/06/06.jpg",
+          "darkClock": false
+        },
+        {
+          "hour": 9,
+          "bg": "dynamic/06/09.jpg",
+          "darkClock": false
+        },
+        {
+          "hour": 11,
+          "bg": "dynamic/06/11.jpg",
+          "darkClock": false
+        },
+        {
+          "hour": 15,
+          "bg": "dynamic/06/15.jpg",
+          "darkClock": false
+        },
+        {
+          "hour": 18,
+          "bg": "dynamic/06/18.jpg",
+          "darkClock": false
+        },
+        {
+          "hour": 20,
+          "bg": "dynamic/06/20.jpg",
+          "darkClock": false
+        },
+        {
+          "hour": 22,
+          "bg": "dynamic/06/22.jpg",
+          "darkClock": false
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "name": "Dynamic 07",
+      "frames": [
+        {
+          "hour": 6,
+          "bg": "dynamic/07/06.jpg",
+          "darkClock": false
+        },
+        {
+          "hour": 12,
+          "bg": "dynamic/07/12.jpg",
+          "darkClock": false
+        },
+        {
+          "hour": 18,
+          "bg": "dynamic/07/18.jpg",
+          "darkClock": false
+        },
+        {
+          "hour": 20,
+          "bg": "dynamic/07/20.jpg",
+          "darkClock": false
+        }
       ]
     }
   ]
