@@ -9,15 +9,24 @@ Kho cảnh nền đa lớp công khai cho **MinsunTVOs** — tối ưu riêng ch
 ```text
 MinsunTVOs-Scenes/
 ├── README.md
-├── scenes.json                 # Danh mục toàn bộ cảnh & thông số tọa độ
+├── scenes.json                 # Danh mục cảnh ngẫu nhiên (Kho GitHub Online)
+├── dynamic.json                # Danh mục Dynamic Wallpaper theo giờ thực tế (00–24)
 ├── template/
 │   └── template_1280x720.svg   # Khung canh chỉnh chuẩn 1280×720 (mở trên Figma / Photoshop / Canva)
-└── scenes/
-    ├── night/                  # Cảnh đa lớp (có cả bg + fg)
-    │   ├── bg.webp
-    │   └── fg.webp
-    └── my_single_wall/         # Cảnh ảnh đơn (chỉ cần 1 file bg)
-        └── bg.webp
+├── scenes/
+│   ├── night/                  # Cảnh đa lớp (có cả bg + fg)
+│   │   ├── bg.jpg              # Hỗ trợ .jpg / .png / .webp
+│   │   └── fg.png              # Tùy chọn, bắt buộc trong suốt (.png / .webp)
+│   └── my_single_wall/         # Cảnh ảnh đơn (chỉ cần 1 file bg)
+│       └── bg.png
+└── dynamic/
+    └── mountain_01/            # Bộ Dynamic theo giờ (số lượng ảnh tùy ý từ 00 → 24)
+        ├── 05.jpg              # 05:00 sáng
+        ├── 08.png              # 08:00 sáng
+        ├── 08_fg.png           # (Tùy chọn) Tiền cảnh cắt đồng hồ cho mốc 08h
+        ├── 12.jpg              # 12:00 trưa
+        ├── 17.jpg              # 17:00 chiều
+        └── 20.jpg              # 20:00 tối
 ```
 
 ---
@@ -26,8 +35,8 @@ MinsunTVOs-Scenes/
 
 | Thành phần | Kích thước chuẩn | Định dạng khuyên dùng | Kênh trong suốt | Dung lượng mục tiêu |
 | :--- | :--- | :--- | :--- | :--- |
-| **Ảnh nền (`bg`)** | **`1280 × 720 px`** (`16:9`) | `.webp` *(hoặc `.jpg`)* | Không | **80 – 180 KB** |
-| **Ảnh tiền cảnh (`fg`)** | **`1280 × 720 px`** *(hoặc `960 × 540 px`)* | `.webp` *(hoặc `.png`)* | **Bắt buộc có (Alpha)** | **80 – 200 KB** |
+| **Ảnh nền (`bg`)** | **`1280 × 720 px`** (`16:9`) | **`.jpg` / `.png` / `.webp`** | Không | **80 – 180 KB** |
+| **Ảnh tiền cảnh (`fg`)** | **`1280 × 720 px`** *(hoặc `960 × 540 px`)* | **`.png` / `.webp`** | **Bắt buộc có (Alpha trong suốt)** | **80 – 200 KB** |
 
 > **Lưu ý:** Giữ tổng dung lượng 1 bộ cảnh (`bg + fg`) dưới **~350 KB** để máy chiếu tải trong `< 0.3 giây` và không gây giật khi chuyển cảnh.
 
@@ -125,6 +134,38 @@ Launcher dùng hệ lưới `960 × 540` đơn vị (`u`). Khi thiết kế trê
 
 ---
 
-## 6. Cách cập nhật lên máy chiếu
-1. Push ảnh mới và file `scenes.json` lên nhánh `main` của repo này.
-2. Máy chiếu sẽ tự động cập nhật theo chu kỳ bạn đã chọn trong **Cài đặt → Giao diện và cảnh → Kho cảnh Online (0 lưu trữ)** (`5 phút`, `15 phút`, `30 phút`, hoặc `Mỗi ngày 1 cảnh`), hoặc bấm **Đổi cảnh Online ngay** để xem tức thì.
+## 6. Chế độ Dynamic Wallpaper theo thời gian thực (`dynamic/` & `dynamic.json`)
+
+Ngoài kho cảnh ngẫu nhiên `scenes/`, bạn có thể tạo các bộ **Dynamic Wallpaper** tự động biến đổi theo giờ thực tế từ **`00` đến `24`** trong thư mục `dynamic/`.
+
+### Quy tắc thông minh theo giờ (`00` – `24`)
+- **Không giới hạn số lượng mốc giờ:** Bạn có thể đặt 2, 4, 6, 8 hoặc đủ 24 ảnh trong một bộ (ví dụ: `05.jpg`, `08.png`, `12.jpg`, `15.jpg`, `17.jpg`, `20.jpg`, `23.png`).
+- **Tự động phân loại thông minh:** Hệ thống lấy tất cả các mốc giờ hiện có trong bộ, sắp xếp tăng dần và tự chọn **mốc giờ gần nhất `<= giờ hiện tại`** (nếu đang trước mốc sớm nhất trong ngày thì tự nối tiếp về mốc muộn nhất của đêm hôm trước).
+- **Hỗ trợ đầy đủ định dạng:** `bg` hỗ trợ `.jpg`, `.jpeg`, `.png`, `.webp`. Nếu muốn cắt ngang đồng hồ ở một mốc giờ nào đó, thêm ảnh tiền cảnh trong suốt `.png` hoặc `.webp` (ví dụ `08_fg.png` hoặc `08_fg.webp`).
+
+### Mẫu khai báo trong `dynamic.json`
+```json
+{
+  "version": 1,
+  "sets": [
+    {
+      "id": "mountain_01",
+      "name": "Núi tuyết 24h",
+      "frames": [
+        { "hour": 5,  "bg": "dynamic/mountain_01/05.jpg", "darkClock": false },
+        { "hour": 8,  "bg": "dynamic/mountain_01/08.png", "fg": "dynamic/mountain_01/08_fg.png", "darkClock": true },
+        { "hour": 12, "bg": "dynamic/mountain_01/12.jpg", "darkClock": true },
+        { "hour": 17, "bg": "dynamic/mountain_01/17.jpg", "darkClock": false },
+        { "hour": 20, "bg": "dynamic/mountain_01/20.jpg", "darkClock": false }
+      ]
+    }
+  ]
+}
+```
+*(Các trường tọa độ `clockTopU`, `clockSizeU`, `clockLeftU`, `dateTopU`, `waterSplit` có thể đặt cho từng `frame` giống `scenes.json`, nếu bỏ qua sẽ dùng mặc định chuẩn `62 / 178 / 0 / 42`.)*
+
+---
+
+## 7. Cách cập nhật lên máy chiếu
+1. Push ảnh mới và file `scenes.json` (hoặc `dynamic.json`) lên nhánh `main` của repo này.
+2. Máy chiếu sẽ tự động cập nhật theo chế độ bạn chọn trong **Cài đặt → Màn hình chính → Nguồn hình nền**.
