@@ -1,4 +1,15 @@
 {
   "version": 1,
-  "sets": []
+  "sets": [
+    {
+      "id": "01",
+      "name": "Dynamic 01",
+      "frames": [
+        { "hour": 6,  "bg": "dynamic/01/06.jpg", "darkClock": false },
+        { "hour": 12, "bg": "dynamic/01/12.jpg", "darkClock": false },
+        { "hour": 17, "bg": "dynamic/01/17.jpg", "darkClock": false },
+        { "hour": 21, "bg": "dynamic/01/21.jpg", "darkClock": false }
+      ]
+    }
+  ]
 }
