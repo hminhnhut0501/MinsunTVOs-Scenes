@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+  <!-- Background guide -->
+  <rect width="1280" height="720" fill="#10141e"/>
+
+  <!-- Grid lines (every 80px) -->
+  <g stroke="#ffffff" stroke-opacity="0.08" stroke-width="1">
+    <line x1="640" y1="0" x2="640" y2="720"/>
+    <line x1="0" y1="360" x2="1280" y2="360"/>
+  </g>
+
+  <!-- Date & Weather safe zone (dateTopU = 42 -> ~56px) -->
+  <rect x="440" y="34" width="400" height="36" rx="8" fill="#4da6ff" fill-opacity="0.18" stroke="#4da6ff" stroke-dasharray="6,4"/>
+  <text x="640" y="57" fill="#99ccff" font-family="sans-serif" font-size="16" text-anchor="middle">DATE &amp; WEATHER (y ≈ 56px, dateTopU: 42)</text>
+
+  <!-- Clock safe zone (clockTopU = 62 -> ~83px, height ~237px) -->
+  <rect x="340" y="83" width="600" height="237" rx="16" fill="#ffffff" fill-opacity="0.08" stroke="#ffffff" stroke-width="2" stroke-dasharray="8,6"/>
+  <text x="640" y="235" fill="#ffffff" fill-opacity="0.30" font-family="sans-serif" font-size="140" font-weight="bold" text-anchor="middle">9:41</text>
+  <text x="640" y="106" fill="#ffffff" fill-opacity="0.85" font-family="sans-serif" font-size="15" text-anchor="middle">GIANT GLASS CLOCK (y: 83px → 320px | clockTopU: 62, clockSizeU: 178)</text>
+
+  <!-- Foreground depth cutout zone (fg.webp) -->
+  <rect x="0" y="220" width="1280" height="260" fill="#33cc99" fill-opacity="0.12" stroke="#33cc99" stroke-width="2" stroke-dasharray="10,5"/>
+  <text x="640" y="385" fill="#66ffcc" font-family="sans-serif" font-size="18" font-weight="bold" text-anchor="middle">FOREGROUND CUTOUT ZONE (fg.webp) — y: 220px → 480px (Cắt ngang nửa dưới đồng hồ)</text>
+
+  <!-- Dock Liquid Glass safe zone -->
+  <rect x="140" y="565" width="1000" height="135" rx="28" fill="#ff9933" fill-opacity="0.16" stroke="#ff9933" stroke-width="2" stroke-dasharray="8,4"/>
+  <text x="640" y="638" fill="#ffcc88" font-family="sans-serif" font-size="18" font-weight="bold" text-anchor="middle">LIQUID GLASS DOCK ZONE (y: 565px → 700px) — Tránh đặt chi tiết quan trọng ở đây</text>
+</svg>
